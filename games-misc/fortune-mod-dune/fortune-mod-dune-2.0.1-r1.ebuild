@@ -11,7 +11,7 @@ S=${WORKDIR}/${MY_P}
 
 LICENSE="free-noncomm"
 SLOT="0"
-KEYWORDS="~alpha ~amd64 ~arm ~hppa ~m68k ~mips ~ppc64 ~x86 ~amd64-linux ~x86-linux ~ppc-macos"
+KEYWORDS="~alpha ~amd64 ~arm ~hppa ~m68k ~mips ~ppc64 ~x86"
 
 RDEPEND="games-misc/fortune-mod"
 
